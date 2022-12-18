@@ -18,7 +18,9 @@
 3、回到项目，在terminal使用以下命令：
 
 
-`npx sequelize-cli model:generate --name alluser --attributes username:string,password:string,email:string,emailVerifiedAt:date,birthday:date,postalcode:integer,cityid:integer,townshipid:integer,status:string,usertype:string`
+```
+npx sequelize-cli model:generate --name alluser --attributes username:string,password:string,email:string,emailVerifiedAt:date,birthday:date,postalcode:integer,cityid:integer,townshipid:integer,status:string,usertype:string
+```
 
 
 这个命令的意思就是新建一个model，名字就是alluser。（和table同名）
@@ -27,8 +29,10 @@ _注意id、createdAt、updatedAt三项本来我们的表格里是有的，但�
 
 4、上面的命令自动生成了两个文件：
 
-`New model was created at /Users/userpc/Desktop/わかる/wakaruConsole/models/alluser.js .`
-`New migration was created at /Users/userpc/Desktop/わかる/wakaruConsole/migrations/20221218135637-create-alluser.js .`
+```
+New model was created at /Users/userpc/Desktop/わかる/wakaruConsole/models/alluser.js .
+New migration was created at /Users/userpc/Desktop/わかる/wakaruConsole/migrations/20221218135637-create-alluser.js .
+```
 
 
 一个是model，一个是migration。
@@ -50,9 +54,11 @@ _注意id、createdAt、updatedAt三项本来我们的表格里是有的，但�
 7、然后在app.js中，引入我们做好的模型并且sync
 
 
-`const exisUser = require("./models").alluser;`
+```
+const exisUser = require("./models").alluser;
 
-`exisUser.sync();`
+exisUser.sync();
+```
 
 这样就可以开始使用了。
 

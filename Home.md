@@ -12,6 +12,9 @@ FAQ管理
 
 # 画面構成
 
+
+[FIGMA](https://www.figma.com/file/Yy5bOb1aqaMIvzclzQE9sf/Wakaru-Console?node-id=33%3A2&t=1BCcHUIVRUIoMSwm-0)
+
 # 需要逐步完成的功能
 
 1/4 update

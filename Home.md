@@ -31,10 +31,12 @@ FAQ管理
 * 变更提交时对话框确认（只有FAQ有）
 * User密码重置功能 重置成特定的值
 * Error Catch
+* カテゴリ管理機能(イベントカテゴリ、行政情報カテゴリ、Faqカテゴリ、Postカテゴリ)
 
 
 # 锦上添花的fancy ideas
 
+* tag
 * 行政event等情报的发布预览
 * QR code扫码登陆管理系统
 * popup做一些指引

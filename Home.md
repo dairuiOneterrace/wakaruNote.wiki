@@ -36,7 +36,7 @@ FAQ管理
 * 回答畫面+more
 * preview
 * NG words
-* SuperAdmin can edit example
+* ~~SuperAdmin can edit example~~
 
 
 

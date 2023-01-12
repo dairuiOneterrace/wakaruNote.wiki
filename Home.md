@@ -32,7 +32,7 @@ FAQ管理
 * User密码重置功能 重置成特定的值
 * Error Catch
 * ~~カテゴリ管理機能(イベントカテゴリ、行政情報カテゴリ、Faqカテゴリ、Postカテゴリ)~~
-* Admin才能login
+* ~~Admin才能login~~
 
 
 # 锦上添花的fancy ideas

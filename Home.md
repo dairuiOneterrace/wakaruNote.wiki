@@ -33,7 +33,11 @@ FAQ管理
 * Error Catch (進行中)
 * ~~カテゴリ管理機能(イベントカテゴリ、行政情報カテゴリ、Faqカテゴリ、Postカテゴリ)~~
 * ~~Admin才能login~~]
-* Delete Image upload
+* 回答畫面+more
+* preview
+* NG words
+* SuperAdmin can edit example
+
 
 
 # 锦上添花的fancy ideas

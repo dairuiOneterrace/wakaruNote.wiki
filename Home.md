@@ -32,7 +32,8 @@ FAQ管理
 * User密码重置功能 重置成特定的值
 * Error Catch (進行中)
 * ~~カテゴリ管理機能(イベントカテゴリ、行政情報カテゴリ、Faqカテゴリ、Postカテゴリ)~~
-* ~~Admin才能login~~
+* ~~Admin才能login~~]
+* Delete Image upload
 
 
 # 锦上添花的fancy ideas

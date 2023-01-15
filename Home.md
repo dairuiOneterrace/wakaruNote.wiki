@@ -43,7 +43,7 @@ FAQ管理
 # 锦上添花的fancy ideas
 
 * tag
-* 行政event等情报的发布预览
+* ~~行政event等情报的发布预览~~
 * QR code扫码登陆管理系统
 * popup做一些指引
 * 有一些东西可以做model

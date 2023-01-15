@@ -34,7 +34,7 @@ FAQ管理
 * ~~カテゴリ管理機能(イベントカテゴリ、行政情報カテゴリ、Faqカテゴリ、Postカテゴリ)~~
 * ~~Admin才能login~~]
 * 回答畫面+more
-* preview
+* ~~preview~~
 * NG words
 * ~~SuperAdmin can edit example~~
 
